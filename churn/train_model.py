@@ -22,8 +22,6 @@ def train():
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=42, stratify=y
     )
-
-    # Identify categorical + numeric columns
     cat_cols = X.select_dtypes(include=["object"]).columns.tolist()
     num_cols = X.select_dtypes(exclude=["object"]).columns.tolist()
 

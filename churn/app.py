@@ -11,8 +11,6 @@ st.title("📉 Customer Churn Prediction")
 
 st.write("Fill out customer details to predict if they are likely to churn.")
 
-# Collect inputs dynamically from model training data
-# (load cleaned data to know columns)
 cleaned = pd.read_csv(os.path.join("churn" ,"data", "churn_clean.csv"))
 target = "Churn"
 features = [c for c in cleaned.columns if c != target]
